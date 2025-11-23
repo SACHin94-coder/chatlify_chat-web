@@ -1,0 +1,73 @@
+# Operating System and Editor Specific
+.DS_Store
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Node.js (Frontend and/or Backend)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.log
+*.tgz
+.npm/
+.yarn/
+tmp/
+build/
+dist/
+out/
+coverage/
+
+# Python (Backend)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python/
+env/
+venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.env
+.flaskenv
+*.sqlite3
+*.db
+instance/
+media/
+static/ # If generated and not meant for version control
+
+# Java/Maven/Gradle (Backend)
+target/
+build/
+.gradle/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+derby.log
+test-output/
+src/main/resources/application.properties # If sensitive info is stored here, use .env or similar
+src/main/resources/application.yml # If sensitive info is stored here, use .env or similar
+
+# Other common files
+*.swp
+*.bak
+*.swo
+*~
+*.lock
+
+# Uploads/User-generated content (if applicable)
+/uploads/
